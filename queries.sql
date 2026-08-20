@@ -57,4 +57,4 @@ WHERE nom_competence = 'electricite';
 -- Quels objets sont en rayon depuis plus de six mois et devraient être sortis ?
 
 SELECT description_objet, historique_objet, statut_objet FROM objet 
-WHERE historique_objet < '2026-02-18';
+WHERE historique_objet < '2026-02-18' AND statut_objet != 'recyclé';
