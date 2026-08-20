@@ -1,0 +1,24 @@
+DROP TABLE IF EXISTS reparation;
+
+DROP TABLE IF EXISTS inscription;
+
+DROP TABLE IF EXISTS objet; 
+
+DROP TABLE IF EXISTS depot;
+
+DROP TABLE IF EXISTS atelier;
+
+DROP TABLE IF EXISTS competencePersonne;
+
+DROP TABLE IF EXISTS vente;
+
+DROP TABLE IF EXISTS personne;
+
+DROP TABLE IF EXISTS competence;
+
+DROP TYPE IF EXISTS paiement;
+DROP TYPE IF EXISTS type_depot;
+DROP TYPE IF EXISTS categorie;
+DROP TYPE IF EXISTS etat;
+DROP TYPE IF EXISTS statut;
+DROP TYPE IF EXISTS resultat;

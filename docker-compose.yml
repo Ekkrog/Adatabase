@@ -1,0 +1,20 @@
+name: adatabase
+ 
+services:
+  db:
+    image: postgres:17
+    container_name: adatabase
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: adatabase_user
+      POSTGRES_PASSWORD: adatabase_pass
+      POSTGRES_DB: adatabase
+    ports:
+      - "5434:5432"
+    volumes:
+      - adatabase_pgdata:/var/lib/postgresql/data
+      - ./migration_up.sql:/docker-entrypoint-initdb.d/01-migration_up.sql
+      - ./seed.sql:/docker-entrypoint-initdb.d/02-seed.sql
+ 
+volumes:
+  adatabase_pgdata:
