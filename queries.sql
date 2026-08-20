@@ -14,7 +14,7 @@ SELECT count(id), categorie_objet from objet
 GROUP BY categorie_objet
 ORDER BY categorie_objet;
 
-SELECT sum(prix_vente), categorie_objet FROM objet
+SELECT sum(prix_vente) ca, categorie_objet FROM objet
 GROUP BY categorie_objet
 ORDER BY sum(prix_vente) DESC;
 

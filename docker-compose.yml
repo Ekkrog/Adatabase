@@ -15,6 +15,7 @@ services:
       - adatabase_pgdata:/var/lib/postgresql/data
       - ./migration_up.sql:/docker-entrypoint-initdb.d/01-migration_up.sql
       - ./seed.sql:/docker-entrypoint-initdb.d/02-seed.sql
+      - ./migration_down.sql:/migration_down.sql
  
 volumes:
   adatabase_pgdata:
